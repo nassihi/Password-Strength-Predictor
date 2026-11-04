@@ -1,0 +1,12 @@
+
+# Data Science et manipulation des données
+pandas==2.2.3
+numpy==2.1.3
+
+# Machine Learning
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# API Backend
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
