@@ -7,13 +7,13 @@ A Machine Learning-based web application designed to predict password strength u
 
 
 ### Home Page
-![Home Page](screenshots/homepage.png)
+<img width="758" height="523" alt="Image" src="https://github.com/user-attachments/assets/f02c9655-616e-412d-8d0c-738318810f42" />
 
 ### Password Strength Prediction
-![Prediction Result](screenshots/password-prediction.png)
+<img width="777" height="481" alt="Image" src="https://github.com/user-attachments/assets/10118344-0d8e-4b71-849b-00adb7237545" />
 
 ### API Documentation
-![API Documentation](screenshots/api-documentation.png)
+<img width="813" height="149" alt="Image" src="https://github.com/user-attachments/assets/cc856ece-c699-4f1a-85dd-6400813274cf" />
 
 
 ---
