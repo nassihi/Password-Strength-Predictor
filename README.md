@@ -18,7 +18,7 @@ A Machine Learning-based web application designed to predict password strength u
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Password Strength Predictor is a web application that uses Machine Learning techniques to evaluate password strength.
 
@@ -26,7 +26,7 @@ Users can enter a password through the web interface and receive a prediction ge
 
 The project demonstrates the integration of Machine Learning into a web application through a REST API.
 
-## ✨ Features
+## Features
 
 - Password strength prediction using Machine Learning.
 - Data processing and model training.
@@ -34,7 +34,7 @@ The project demonstrates the integration of Machine Learning into a web applicat
 - Interactive frontend developed with Angular.
 - Backend and frontend integration through HTTP requests.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Backend
 - Python
@@ -56,7 +56,7 @@ The project demonstrates the integration of Machine Learning into a web applicat
 - Model Evaluation
 - Model Serialization using Joblib
 
-## 🧠 Machine Learning Workflow
+## Machine Learning Workflow
 
 The Machine Learning workflow consists of the following steps:
 
@@ -69,7 +69,7 @@ The Machine Learning workflow consists of the following steps:
 7. Model serialization using Joblib.
 8. Integration of the trained model into the FastAPI backend.
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 ```text
 ML-password-strength/
@@ -162,7 +162,7 @@ Open the application:
 
 http://localhost:4200
 
-## 📊 Model Evaluation
+## Model Evaluation
 
 The model is evaluated using classification metrics such as:
 
@@ -173,7 +173,7 @@ The model is evaluated using classification metrics such as:
 
 <!-- Add your actual evaluation results here -->
 
-## 👩‍💻 Author
+## Author
 
 **Zineb NASSIHI**
 
