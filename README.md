@@ -1,9 +1,9 @@
 
-# 🔐 Password Strength Predictor
+# Password Strength Predictor
 
 A Machine Learning-based web application designed to predict password strength using a trained classification model. The application combines a Python backend powered by FastAPI with an interactive Angular frontend.
 
-## 📸 Application Preview
+## Application Preview
 
 
 ### Home Page
