@@ -72,8 +72,8 @@ The Machine Learning workflow consists of the following steps:
 ## 🏗️ Project Architecture
 
 ```text
-ML-password-strength/
-│
+password-strength-predictor/
+├── .github/
 ├── backend/
 │   ├── app/
 │   │   ├── api/
@@ -81,17 +81,17 @@ ML-password-strength/
 │   │   ├── services/
 │   │   └── main.py
 │   └── requirements.txt
-│
 ├── frontend/
 │   ├── src/
 │   ├── angular.json
 │   └── package.json
-│
-├── screenshots/
-│
+├── notebooks/
+│   ├── data.csv
+│   └── password_strength_prediction.ipynb
 ├── .gitignore
 └── README.md
 ```
+
 
 ## ⚙️ Installation and Setup
 
